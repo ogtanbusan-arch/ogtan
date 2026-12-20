@@ -1,0 +1,35 @@
+[project]
+name = "ogtan"
+version = "0.1.0"
+description = "ogtan: local LLM, worker pool, platform"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "httpx>=0.27",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["04_platform/core/src/ogtan"]
+
+[tool.pytest.ini_options]
+testpaths = ["04_platform/tests"]
+pythonpath = ["04_platform/core/src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["04_platform/core/src", "04_platform/tests"]
+extend-exclude = ["02_llm/models", "02_llm/runtimes", "06_data", "08_logs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
