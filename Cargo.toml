@@ -3,6 +3,7 @@ resolver = "3"
 members = [
     "03_workerpool/orchestrator/ogtan-core",
     "03_workerpool/orchestrator/ogtan-router",
+    "03_workerpool/orchestrator/ogtan-queue",
 ]
 
 [workspace.package]
