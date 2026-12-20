@@ -1,0 +1,25 @@
+﻿llama-bench.exe : ggml_cuda_init: found 1 CUDA devices (Total VRAM: 8123 MiB):
+At line:4 char:1
++ & "$d\llama-bench.exe" -m $m -ngl 99 -ncmoe 24,28,32,36,40 -fa on -p  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ggml_cuda_init:...RAM: 8123 MiB)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Device 0: NVIDIA GeForce RTX 5060 Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 8123 MiB
+load_backend: loaded CUDA backend from C:\ogtan\02_llm\runtimes\llama-b13526-cuda13\ggml-cuda.dll
+load_backend: loaded RPC backend from C:\ogtan\02_llm\runtimes\llama-b13526-cuda13\ggml-rpc.dll
+load_backend: loaded CPU backend from C:\ogtan\02_llm\runtimes\llama-b13526-cuda13\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl |  n_cpu_moe |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ---------: | --: | --------------: | -------------------: |
+| qwen35moe 35B.A3B Q4_K - Medium |  20.60 GiB |    34.66 B | CUDA       |  99 |         24 |   1 |           pp512 |        94.57 ± 10.96 |
+| qwen35moe 35B.A3B Q4_K - Medium |  20.60 GiB |    34.66 B | CUDA       |  99 |         24 |   1 |            tg64 |          9.31 ± 0.26 |
+| qwen35moe 35B.A3B Q4_K - Medium |  20.60 GiB |    34.66 B | CUDA       |  99 |         28 |   1 |           pp512 |        114.22 ± 3.74 |
+| qwen35moe 35B.A3B Q4_K - Medium |  20.60 GiB |    34.66 B | CUDA       |  99 |         28 |   1 |            tg64 |         11.72 ± 0.10 |
+| qwen35moe 35B.A3B Q4_K - Medium |  20.60 GiB |    34.66 B | CUDA       |  99 |         32 |   1 |           pp512 |       439.09 ± 55.77 |
+| qwen35moe 35B.A3B Q4_K - Medium |  20.60 GiB |    34.66 B | CUDA       |  99 |         32 |   1 |            tg64 |         46.32 ± 1.52 |
+| qwen35moe 35B.A3B Q4_K - Medium |  20.60 GiB |    34.66 B | CUDA       |  99 |         36 |   1 |           pp512 |       397.72 ± 31.19 |
+| qwen35moe 35B.A3B Q4_K - Medium |  20.60 GiB |    34.66 B | CUDA       |  99 |         36 |   1 |            tg64 |         42.18 ± 1.65 |
+| qwen35moe 35B.A3B Q4_K - Medium |  20.60 GiB |    34.66 B | CUDA       |  99 |         40 |   1 |           pp512 |       358.27 ± 12.71 |
+| qwen35moe 35B.A3B Q4_K - Medium |  20.60 GiB |    34.66 B | CUDA       |  99 |         40 |   1 |            tg64 |         38.81 ± 1.49 |
+
+build: d2413cefa (13526)

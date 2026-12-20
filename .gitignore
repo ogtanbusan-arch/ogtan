@@ -1,0 +1,32 @@
+# 대용량/재생성 가능
+02_llm/models/
+02_llm/runtimes/
+06_data/raw/
+06_data/processed/
+06_data/vector-store/
+08_logs/
+09_archive/
+03_workerpool/logs/
+03_workerpool/queue/*.db
+
+# 비밀/환경
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# 언어별
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+target/
+dist/
+build/
+
+# OS/에디터
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
