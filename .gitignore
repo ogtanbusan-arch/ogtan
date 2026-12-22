@@ -7,7 +7,28 @@
 08_logs/
 09_archive/
 03_workerpool/logs/
-03_workerpool/queue/*.db
+
+# 로컬 전용 (공개 저장소에 올리지 않는다)
+03_workerpool/orchestrator/
+03_workerpool/tasks/
+03_workerpool/queue/*
+!03_workerpool/queue/.gitkeep
+*.db-wal
+*.db-shm
+pools.yaml
+fleet.yaml
+02_llm/bench/
+00_docs/specs/worker-contract.md
+00_docs/specs/routing-policy.md
+00_docs/specs/task-grades-and-data-handling.md
+00_docs/specs/resource-partitioning.md
+01_env/hardware/pc-spec-*.md
+07_scripts/ogmode.ps1
+07_scripts/run-job.ps1
+07_scripts/snapshot.ps1
+07_scripts/start-llm.ps1
+/Cargo.toml
+/Cargo.lock
 
 # 비밀/환경
 .env
